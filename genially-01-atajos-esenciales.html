@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel 01 · Atajos esenciales</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden}
+body{
+  background:#0B1F12;
+  font-family:'Open Sans',sans-serif;
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:3vh 4vw;
+}
+.badge{font-size:1.1vh;font-weight:600;color:rgba(255,255,255,.42);letter-spacing:2px;text-transform:uppercase;margin-bottom:1vh}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#34D399;margin-right:8px;vertical-align:middle}
+h1{font-size:3.2vh;font-weight:700;letter-spacing:-.5px;line-height:1.15;margin-bottom:.5vh}
+.sub{font-size:1.4vh;color:rgba(255,255,255,.42);margin-bottom:2.5vh}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1vh}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-left:3px solid #34D399;border-radius:0 10px 10px 0;padding:1.4vh 1.5vw}
+.ck{font-size:1.8vh;font-weight:600;color:#34D399;font-family:'Courier New',monospace;margin-bottom:.4vh;line-height:1.2}
+.cd{font-size:1.2vh;color:rgba(255,255,255,.6);line-height:1.45}
+.ic{display:flex;align-items:center;justify-content:center;background:rgba(33,115,70,.18);border-radius:10px;border:1px solid rgba(52,211,153,.15)}
+.wide{grid-column:1/-1}
+.ft{margin-top:1.5vh;font-size:1vh;color:rgba(255,255,255,.2);display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="badge"><span class="dot"></span>Infografía 01 / 04 &nbsp;·&nbsp; Microsoft Excel</div>
+<h1>Atajos y funciones esenciales</h1>
+<p class="sub">Domina los comandos más importantes para trabajar con eficiencia</p>
+<div class="grid">
+  <div class="card"><div class="ck">=SUMA()</div><div class="cd">Suma un rango de celdas numéricas</div></div>
+  <div class="card"><div class="ck">Ctrl+Shift+*</div><div class="cd">Selección rápida de la región actual</div></div>
+  <div class="card"><div class="ck">Ctrl+C / V</div><div class="cd">Copiar y pegar contenido de celdas</div></div>
+
+  <div class="card"><div class="ck">F2</div><div class="cd">Editar celda activa directamente</div></div>
+  <div class="ic">
+    <svg viewBox="0 0 110 110" style="width:10vh;height:10vh">
+      <rect width="110" height="110" rx="20" fill="#217346"/>
+      <rect x="57" y="18" width="36" height="8" rx="3" fill="white" opacity=".85"/>
+      <rect x="57" y="30" width="36" height="8" rx="3" fill="white" opacity=".65"/>
+      <rect x="57" y="42" width="36" height="8" rx="3" fill="white" opacity=".45"/>
+      <rect x="57" y="54" width="36" height="8" rx="3" fill="white" opacity=".3"/>
+      <text x="34" y="82" text-anchor="middle" font-size="60" font-weight="800" fill="white" font-family="Arial,sans-serif">X</text>
+    </svg>
+  </div>
+  <div class="card"><div class="ck">=MIN()</div><div class="cd">Devuelve el valor mínimo del rango</div></div>
+
+  <div class="card"><div class="ck">=MAX()</div><div class="cd">Devuelve el valor máximo del rango</div></div>
+  <div class="card"><div class="ck">Lista</div><div class="cd">Validación de datos: menú desplegable en celda</div></div>
+  <div class="card"><div class="ck">Alt+L</div><div class="cd">Acceso rápido al menú de datos y listas</div></div>
+
+  <div class="card wide"><div class="ck">Ctrl+T</div><div class="cd">Convierte un rango en tabla inteligente con filtros, formato automático y referencias estructuradas</div></div>
+</div>
+<div class="ft"><span>Excel · Funciones esenciales</span><span>infografia-excel-01</span></div>
+</body>
+</html>

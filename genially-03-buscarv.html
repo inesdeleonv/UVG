@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Excel 03 · BUSCARV</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden}
+body{
+  background:#0B1F12;
+  font-family:'Open Sans',sans-serif;
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:2.5vh 4vw;
+}
+.badge{font-size:1.1vh;font-weight:600;color:rgba(255,255,255,.42);letter-spacing:2px;text-transform:uppercase;margin-bottom:.8vh}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#34D399;margin-right:8px;vertical-align:middle}
+h1{font-size:3.2vh;font-weight:700;letter-spacing:-.5px;line-height:1.15;margin-bottom:.4vh}
+.sub{font-size:1.4vh;color:rgba(255,255,255,.42);margin-bottom:1.8vh}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1vh;margin-bottom:1vh}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-left:3px solid #34D399;border-radius:0 10px 10px 0;padding:1.3vh 1.5vw}
+.ck{font-size:1.6vh;font-weight:600;color:#34D399;font-family:'Courier New',monospace;margin-bottom:.4vh;line-height:1.2}
+.cd{font-size:1.1vh;color:rgba(255,255,255,.6);line-height:1.45}
+.ic{display:flex;align-items:center;justify-content:center;background:rgba(33,115,70,.18);border-radius:10px;border:1px solid rgba(52,211,153,.15)}
+.syntax{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:1.2vh 2vw;font-family:'Courier New',monospace;font-size:1.55vh;margin-bottom:1vh;line-height:1.9}
+.pr{color:#F87171}.pb{color:#60A5FA}.pg{color:#34D399}.pa{color:#FBBF24}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:1vh;margin-bottom:1vh}
+.cr{border-left-color:#F87171}.cb{border-left-color:#60A5FA}.ca{border-left-color:#FBBF24}
+.ck-r{color:#F87171}.ck-b{color:#60A5FA}.ck-a{color:#FBBF24}
+.note{font-size:1vh;color:rgba(255,255,255,.35);margin-bottom:.7vh}
+table{border-collapse:collapse;width:100%;font-size:1.15vh}
+th{background:#217346;color:#fff;padding:.7vh 1.2vw;font-weight:600;text-align:left}
+td{border:1px solid rgba(255,255,255,.1);padding:.6vh 1.2vw;background:rgba(255,255,255,.04);color:rgba(255,255,255,.8)}
+.hi td{background:rgba(52,211,153,.15);color:#34D399;font-weight:600}
+.res{font-family:'Courier New',monospace;font-size:1.1vh;color:#34D399;vertical-align:middle;white-space:nowrap}
+.ft{margin-top:1.2vh;font-size:1vh;color:rgba(255,255,255,.2);display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="badge"><span class="dot"></span>Infografía 03 / 04 &nbsp;·&nbsp; Microsoft Excel</div>
+<h1>Función BUSCARV</h1>
+<p class="sub">Busca un valor en la primera columna de una tabla y devuelve un dato de la misma fila</p>
+
+<div class="row">
+  <div class="card"><div class="ck">¿Qué hace?</div><div class="cd">Busca un valor en la primera columna de una tabla o rango de datos</div></div>
+  <div class="ic">
+    <svg viewBox="0 0 100 100" style="width:9vh;height:9vh">
+      <rect width="100" height="100" rx="18" fill="#217346"/>
+      <rect x="52" y="16" width="32" height="7" rx="3" fill="white" opacity=".85"/>
+      <rect x="52" y="27" width="32" height="7" rx="3" fill="white" opacity=".65"/>
+      <rect x="52" y="38" width="32" height="7" rx="3" fill="white" opacity=".45"/>
+      <rect x="52" y="49" width="32" height="7" rx="3" fill="white" opacity=".3"/>
+      <text x="31" y="75" text-anchor="middle" font-size="52" font-weight="800" fill="white" font-family="Arial,sans-serif">X</text>
+    </svg>
+  </div>
+  <div class="card"><div class="ck">¿Qué devuelve?</div><div class="cd">El dato ubicado en la misma fila, en la columna que se indique</div></div>
+</div>
+
+<div class="syntax">=BUSCARV(<span class="pr">valor_buscado</span>; <span class="pb">matriz_tabla</span>; <span class="pg">indicador_columnas</span>; <span class="pa">[rango]</span>)</div>
+
+<div class="g2">
+  <div class="card cr"><div class="ck ck-r">valor_buscado</div><div class="cd">El dato que deseas encontrar en la primera columna de la tabla</div></div>
+  <div class="card cb"><div class="ck ck-b">matriz_tabla</div><div class="cd">El rango de celdas donde se realizará la búsqueda, ej. A2:C10</div></div>
+  <div class="card"><div class="ck">indicador_columnas</div><div class="cd">Número de la columna cuyo valor se desea retornar</div></div>
+  <div class="card ca"><div class="ck ck-a">[rango]</div><div class="cd">FALSO = coincidencia exacta · VERDADERO = aproximada</div></div>
+</div>
+
+<p class="note">Ejemplo práctico — buscar el cargo del empleado con código 103:</p>
+<table>
+  <tr><th>Código</th><th>Empleado</th><th>Cargo</th><th>Fórmula aplicada</th></tr>
+  <tr><td>101</td><td>Ana</td><td>Gerente</td><td class="res" rowspan="4">=BUSCARV(103; A2:C5; 3; FALSO)<br><br>&#8594; Resultado: Contadora</td></tr>
+  <tr><td>102</td><td>Cielo</td><td>Asistente</td></tr>
+  <tr class="hi"><td>103</td><td>Marta</td><td>Contadora</td></tr>
+  <tr><td>104</td><td>Kevin</td><td>Asistente</td></tr>
+</table>
+<div class="ft"><span>Excel · Función BUSCARV</span><span>infografia-excel-03</span></div>
+</body>
+</html>
